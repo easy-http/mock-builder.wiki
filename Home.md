@@ -1,4 +1,4 @@
-The **Mock Builder** creates a fluid interface to build HTTP mocks to test with Guzzle, Symfony or others HTTP Clients. The main idea of Mock Builder is to create an expectation and to return a predefined response. Take a look at the following example:
+The **Mock Builder** creates a fluid interface to build HTTP mocks with an expressive syntax to test with Guzzle, Symfony or others HTTP Clients. The main idea of Mock Builder is to create an expectation and to return a predefined response. Take a look at the following example:
 
 ```php
 use EasyHttp\MockBuilder\HttpMock;
