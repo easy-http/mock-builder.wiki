@@ -87,7 +87,7 @@ $builder
         ...
 ```
 
-### queryParamsExists
+### queryParamsExist
 
 It expects a query parameters set exists.
 
@@ -102,7 +102,7 @@ $builder
         ...
 ```
 
-### queryParamsNotExists
+### queryParamsNotExist
 
 It expects a query parameters set does not exists.
 
@@ -168,7 +168,7 @@ $builder
         ...
 ```
 
-### headersExists
+### headersExist
 
 It expects a headers set exists.
 
@@ -183,7 +183,7 @@ $builder
         ...
 ```
 
-### headersNotExists
+### headersNotExist
 
 It expects a headers set does not exists.
 
