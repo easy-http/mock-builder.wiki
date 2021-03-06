@@ -60,14 +60,14 @@ $builder
         ...
 ```
 
-### queryParamNotExists
+### queryParamNotExist
 
 It expects a query parameter does not exists.
 
 ```php
 $builder
     ->when()
-        ->queryParamNotExists('pages')
+        ->queryParamNotExist('pages')
     ->then()
         ...
 ```
@@ -94,7 +94,7 @@ It expects a query parameters set exists.
 ```php
 $builder
     ->when()
-        ->queryParamsExists([
+        ->queryParamsExist([
             'pages',
             'npage'
         ])
@@ -109,7 +109,7 @@ It expects a query parameters set does not exists.
 ```php
 $builder
     ->when()
-        ->queryParamsNotExists([
+        ->queryParamsNotExist([
             'pages',
             'npage'
         ])
@@ -141,14 +141,14 @@ $builder
         ...
 ```
 
-### headerNotExists
+### headerNotExist
 
 It expects a header does not exist.
 
 ```php
 $builder
     ->when()
-        ->headerNotExists('Authorization')
+        ->headerNotExist('Authorization')
     ->then()
         ...
 ```
@@ -175,7 +175,7 @@ It expects a headers set exists.
 ```php
 $builder
     ->when()
-        ->headersExists([
+        ->headersExist([
             'Authorization',
             'Content-Type'
         ])
@@ -190,7 +190,7 @@ It expects a headers set does not exists.
 ```php
 $builder
     ->when()
-        ->headersNotExists([
+        ->headersNotExist([
             'Authorization',
             'Content-Type'
         ])
