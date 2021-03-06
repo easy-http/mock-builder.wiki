@@ -12,6 +12,18 @@ $builder
         ...
 ```
 
+### pathMatch
+
+It expects for a path pattern.
+
+```php
+$builder
+    ->when()
+        ->pathIs('/v1\/products\/[0-9]+/')
+    ->then()
+        ...
+```
+
 ### methodIs
 
 It expects for a method.
