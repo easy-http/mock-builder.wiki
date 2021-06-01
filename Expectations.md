@@ -129,6 +129,18 @@ $builder
         ...
 ```
 
+### headerIsNot
+
+It expects for a header with non-specific value (for example different of Content-Type: text/html).
+
+```php
+$builder
+    ->when()
+        ->headerIsNot('Authorization', 'Basic dXNlcjpwYXNz')
+    ->then()
+        ...
+```
+
 ### headerExists
 
 It expects a header exists.
